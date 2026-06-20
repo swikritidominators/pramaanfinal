@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    /* Summer background */
+    background: linear-gradient(135deg,
+                #fff9c4,
+                #ffe0b2,
+                #ffd6c0);
+}
+
+.container{
+    width:450px;
+    background:rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 10px 30px rgba(255,170,80,0.25);
+    text-align:center;
+}
+
+.logo-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.logo{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+}
+
+h1{
+    color:#ff8c42;
+    font-size:48px;
+    margin-bottom:40px;
+    letter-spacing:2px;
+    font-weight:700;
+}
+
+.button-section{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+button{
+    padding:16px;
+    border:none;
+    border-radius:15px;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+/* Buyer Button */
+#buyerBtn{
+    background:linear-gradient(90deg,#ffd54f,#ffca28);
+    color:#7a4b00;
+}
+
+#buyerBtn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(255,202,40,0.5);
+}
+
+/* Seller Button */
+#sellerBtn{
+    background:linear-gradient(90deg,#ffccbc,#ffab91);
+    color:#8d3b1a;
+}
+
+#sellerBtn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(255,171,145,0.5);
+}
